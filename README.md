@@ -1,5 +1,12 @@
 # Capy 桌面客户端 · 简体中文汉化
 
+<p align="center">
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-PolyForm_Noncommercial_1.0.0-blue" alt="License: PolyForm Noncommercial 1.0.0"></a>
+  <img src="https://img.shields.io/badge/%E4%BB%85%E9%99%90%E9%9D%9E%E5%95%86%E4%B8%9A%E7%94%A8%E9%80%94-orange" alt="仅限非商业用途">
+  <img src="https://img.shields.io/badge/platform-macOS-lightgrey" alt="Platform: macOS">
+  <img src="https://img.shields.io/badge/Capy-0.14.2-black" alt="Capy 0.14.2">
+</p>
+
 给 **Capy 桌面客户端（macOS，Electron）** 做的非官方简体中文汉化补丁。  
 原版 `/Applications/Capy.app` 保持原样、不被修改；登录状态、钥匙串、系统权限、自动更新都不受影响。
 
